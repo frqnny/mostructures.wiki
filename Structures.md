@@ -16,3 +16,6 @@ The lackluster forests of Minecraft are no more! Our mod fixes this by adding fa
 ### Dead Trees
 Just a dead tree, no back story. Please don't sleep near it though.
 ![](https://i.ibb.co/6BWppLB/2020-04-21-13-45-04.png)
+### Overworld Lamppost
+A mysterious lamppost with a free sea lantern! 
+![](https://i.ibb.co/JyJvGvq/2020-04-21-15-37-04.png)
