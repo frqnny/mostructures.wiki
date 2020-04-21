@@ -3,7 +3,7 @@ Our mod adds only STRUCTURES!
 Here is a list of structures.
 ### Ruins
 A mysterious area awaits your discovery. Could it be a shrine to a secret Minecraft God?
-![](https://i.ibb.co/cCwGKhttps://ibb.co/dgzV3Dw04/2020-04-21-13-19-21.png)
+![](https://i.ibb.co/ww79ZV5/2020-04-21-13-19-21.png)
 ### Barn House
 A good old friendly farm, spawning in plains and savannahs! 
 ![](https://i.ibb.co/vjmyZFd/2020-04-21-13-22-37.png)
