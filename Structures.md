@@ -19,3 +19,6 @@ Just a dead tree, no back story. Please don't sleep near it though.
 ### Overworld Lamppost
 A mysterious lamppost with a free sea lantern! 
 ![](https://i.ibb.co/JyJvGvq/2020-04-21-15-37-04.png)
+### Nether Lamppost
+An even more mysterious lamppost in the Nether. Legend says that they lead to The Man's Home...
+![](https://i.ibb.co/JBLMBjX/2020-04-21-18-33-33.png)
