@@ -22,3 +22,6 @@ A mysterious lamppost with a free sea lantern!
 ### Nether Lamppost
 An even more mysterious lamppost in the Nether. Legend says that they lead to The Man's Home...
 ![](https://i.ibb.co/JBLMBjX/2020-04-21-18-33-33.png)
+### Desert Atrium
+???
+![](https://i.ibb.co/89bYFvT/2020-04-22-15-03-51.png)
