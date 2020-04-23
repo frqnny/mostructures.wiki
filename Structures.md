@@ -25,3 +25,6 @@ An even more mysterious lamppost in the Nether. Legend says that they lead to Th
 ### Desert Atrium
 ???
 ![](https://i.ibb.co/89bYFvT/2020-04-22-15-03-51.png)
+### Piglin Outpost
+A scary place, the piglins built an outpost after their bastions were destroyed...
+![](https://i.ibb.co/JqZtm0s/2020-04-23-16-41-50.png)
