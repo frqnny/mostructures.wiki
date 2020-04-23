@@ -18,7 +18,7 @@ Our famous air balloon spawns randomly in the sky in the Overworld, but there is
 ![](https://i.ibb.co/ZLjV674/2020-04-21-13-26-23.png)
 ### Airplane
 A random airplane flying to a nonexistent FranCorp Airport. Also, the airplane is AirFran's plane. 
-![](https://ibb.co/JvkV49X)
+![](https://i.ibb.co/dPKFqRn/2020-04-23-18-56-17.png)
 
 ## Land Generation
 
