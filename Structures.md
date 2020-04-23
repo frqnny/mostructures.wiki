@@ -1,8 +1,8 @@
 # Structures
 Our mod adds only STRUCTURES!
-Here is a list of structures.
+Here is a list of structures. They get updated every time a structure is added. 
 
-## Structures
+##  Overworld Structures
 
 ### Ruins
 A mysterious area awaits your discovery. Could it be a shrine to a secret Minecraft God?
