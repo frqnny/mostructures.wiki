@@ -4,4 +4,5 @@ We are several structures, some with loot and some with spawners with hard mobs 
 ## Structures
 Here is the link to see our structures: [Structure List](https://github.com/franiscoder/mostructures/wiki/Structures)
 ## Config
-Coming soon!
+
+[Config](https://github.com/franiscoder/mostructures/wiki/Config)
