@@ -4,23 +4,23 @@ We do not have a config screen as it would be too heavy, so go to
 ## Options
 Our config does not currently match our structure categories in the structure screen. All of them are true by default.
 Here is a list of structures each toggle controls. 
-### "generateAirFeatures": true,
+### "generateAirFeatures"
 - Air Balloons
 - Airplanes
-### "generateOverworldStructures": true,
+### "generateOverworldStructures"
 - Barnhouse
 - Temple of the Arrogant (Desert Pyramid)
 - Jungle Pyramid
 - The Castle In The Sky
-### "generateLandFeatures": true,
+### "generateLandFeatures"
 - Dead Tree
 - Desert Atrium
 - Boulders
 - Lamppost
-### "generateNetherStructures": true,
+### "generateNetherStructures"
 - Piglin Bastion
-### "generateOceanFeatures": true,
+### "generateOceanFeatures"
 - Ships
 - Volcanic Vents
-### "generateBeachFeatures": true
+### "generateBeachFeatures"
 -Villager Moai
