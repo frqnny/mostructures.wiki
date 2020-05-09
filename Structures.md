@@ -10,7 +10,16 @@ A mysterious area awaits your discovery. Could it be a shrine to a secret Minecr
 ### Barn House
 A good old friendly farm, spawning in plains and savannahs! 
 ![](https://i.ibb.co/vjmyZFd/2020-04-21-13-22-37.png)
-
+### Temple of the Arrogant
+The pyramid welcomes anyone to take its loot, except the one who enters arrogantly.
+![](https://i.ibb.co/1mc0ZZs/2020-04-30-17-38-09.png)
+### Jungle Pyramid
+One of the mod's best RPG experiences, enter through the top to go into an amazing maze, full of scary mobs. The Spawner is located in the bottommost tomb as well as interesting loot scattered around the place!
+On each level, there are animal markings- the top has an eagle, the middle has a serpent, and the bottom has a creeper (not seen here).
+![](https://i.ibb.co/TYpQgWF/2020-05-06-17-07-15.png)
+### The Castle In The Sky
+A magical castle floating on a rock in the sky... it is said that all balloons are floating to the castle in order to claim its throne... 
+![](https://i.ibb.co/TgZYMBk/2020-05-09-14-59-00.png)
 ## Air Features
 
 ### Air Balloon
@@ -28,6 +37,25 @@ The lackluster forests of Minecraft are no more! Our mod fixes this by adding fa
 ### Dead Trees
 Just a dead tree, no back story. Please don't sleep near it though.
 ![](https://i.ibb.co/6BWppLB/2020-04-21-13-45-04.png)
+### Boulder
+A big circular boulder randomly placed around your world, free for you to enjoy its rockiness in case you do not want to go down.
+![](https://i.ibb.co/pZTdz3d/2020-05-07-13-11-45.png)
+
+##Ocean
+
+### Ships
+An adventurous ship. Finally, one that isn't sunken!
+No no, they do not spawn this common. It is just the fact that I made it spawn every 3 chunks, but it should be much rarer. 
+![](https://i.ibb.co/p2LyM5Z/2020-05-09-00-39-28.png)
+### Volcanic Vents
+Explore the oceans and find random volcanic vents! Sometimes even seen coming out of land forming new islands!
+![](https://i.ibb.co/rpxmBTw/2020-05-09-15-48-15.png)
+
+## Beach
+
+### Villager Moais
+The village elders will tell you of the day where they could build giant statues of themselves, and placed them around beaches to commemorate the first victory against the raids...
+![](https://i.ibb.co/bd3KdPS/2020-05-08-23-30-40.png)
 
 ## Miscellaneous
 
