@@ -25,4 +25,4 @@ Here is a list of structures each toggle controls.
 - Ships
 - Volcanic Vents
 ### "generateBeachFeatures"
--Villager Moai
+- Villager Moai
