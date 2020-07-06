@@ -1,4 +1,5 @@
-## Config
+## Config  
+Warning: THIS PIECE IS OUT OF DATE. Mo' Structures 1.0.0 will have a new config, so we will rewrite this page once that is out. 
 We do not have a config screen as it would be too heavy, so go to 
 `[Minecraft Directory; .minecraft]/config/mostructures.json5`
 Please restart Minecraft for changes to take effect. 
