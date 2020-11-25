@@ -1,29 +1,16 @@
 ## Config  
-Warning: THIS PIECE IS OUT OF DATE. Mo' Structures 1.0.0 will have a new config, so we will rewrite this page once that is out. 
-We do not have a config screen as it would be too heavy, so go to 
-`[Minecraft Directory; .minecraft]/config/mostructures.json5`
-Please restart Minecraft for changes to take effect. 
+Hello! Our config for 1.0.0 (Nov 25th, 2020) includes four important sections. 
 
-## Options
-Our config does not currently match our structure categories in the structure screen. All of them are true by default.
-Here is a list of structures each toggle controls. 
-### "generateAirFeatures"
-- Air Balloons
-- Airplanes
-### "generateOverworldStructures"
-- Barnhouse
-- Temple of the Arrogant (Desert Pyramid)
-- Jungle Pyramid
-- The Castle In The Sky
-### "generateLandFeatures"
-- Dead Tree
-- Desert Atrium
-- Boulders
-- Lamppost
-### "generateNetherStructures"
-- Piglin Bastion
-### "generateOceanFeatures"
-- Ships
-- Volcanic Vents
-### "generateBeachFeatures"
-- Villager Moai
+#Features
+Contains true/false statements for each "feature," which is one of Mojang's code that we use to place down certain of our simple structures. You can turn them on and of.
+
+#Feature Chances
+This will determine the chances for each "feature." They are in chance: If a feature's generation chance is 1000, then it will spawn in one of every 1000 chunks.
+
+#Structures
+For more advanced structures, these are true/false statements so you can turn them on or off. Structures uses more advanced code in Minecraft, and will appear in /locate.
+
+#Structure Chances
+These work differently than feature chances. Each structure has a "separation" amount, which is the minimum amount of chunks that they can be away from another structure of its type. "Spacing" corresponds to the maximum amount they can be apart.
+
+
