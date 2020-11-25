@@ -50,7 +50,7 @@ Just a dead tree, no back story. Please don't sleep near it though.
 A big circular boulder randomly placed around your world, free for you to enjoy its rockiness in case you do not want to go down.
 ![](https://i.ibb.co/pZTdz3d/2020-05-07-13-11-45.png)
 
-##Ocean
+## Ocean
 
 ### Ships
 An adventurous ship. Finally, one that isn't sunken!
