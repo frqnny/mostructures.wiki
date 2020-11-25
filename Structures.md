@@ -42,9 +42,9 @@ Our famous air balloon spawns randomly in the sky in the Overworld, but there is
 The lackluster forests of Minecraft are no more! Our mod fixes this by adding fallen logs! Exciting, yes! Better than Terrestria or some other biome mod's forests!
 ![](https://i.ibb.co/FVjyfzL/2020-04-21-13-24-25.png)
 
-### Dead Trees
-Just a dead tree, no back story. Please don't sleep near it though.
-![](https://i.ibb.co/6BWppLB/2020-04-21-13-45-04.png)
+### Fallen Trees
+Just a dead tree, no back story. Please don't sleep near it though. 
+![](https://i.ibb.co/C06PNk1/2020-11-25-14-52-04.png)
 
 ### Boulder
 A big circular boulder randomly placed around your world, free for you to enjoy its rockiness in case you do not want to go down.
