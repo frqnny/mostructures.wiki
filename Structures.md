@@ -20,6 +20,16 @@ On each level, there are animal markings- the top has an eagle, the middle has a
 ### The Castle In The Sky
 A magical castle floating on a rock in the sky... it is said that all balloons are floating to the castle in order to claim its throne... 
 ![](https://i.ibb.co/TgZYMBk/2020-05-09-14-59-00.png)
+### Villager Tower
+A guard tower for villagers wanting some rest. You might find an iron golem or two guarding them.
+![](https://i.ibb.co/yyHNJbw/2020-11-25-14-42-49.png)
+### Villager Market
+The villager economy just globalized! These markets contain friendly villagers and protecting iron golems! 
+![](https://i.ibb.co/yQB2D17/2020-11-25-14-44-11.png)
+### Pillager Factory
+These factories produce needed materials for Pillager Outposts and Woodland Mansions. You will find them by their smokestacks rising over the land. 
+![](https://i.ibb.co/DY3K5nf/2020-11-25-14-46-44.png)
+
 ## Air Features
 
 ### Air Balloon
@@ -71,6 +81,3 @@ A mysterious lamppost with a free sea lantern!
 ### Nether Lamppost
 An even more mysterious lamppost in the Nether. Legend says that they lead to The Man's Home...
 ![](https://i.ibb.co/JBLMBjX/2020-04-21-18-33-33.png)
-### Piglin Outpost
-A scary place, the piglins built an outpost after their bastions were destroyed...
-![](https://i.ibb.co/JqZtm0s/2020-04-23-16-41-50.png)
