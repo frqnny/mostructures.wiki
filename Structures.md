@@ -29,6 +29,15 @@ The villager economy just globalized! These markets contain friendly villagers a
 ### Pillager Factory
 These factories produce needed materials for Pillager Outposts and Woodland Mansions. You will find them by their smokestacks rising over the land. 
 ![](https://i.ibb.co/DY3K5nf/2020-11-25-14-46-44.png)
+### Tavern
+Food and hospitality available at your doorstep!
+![](https://i.ibb.co/G7hYmsr/2021-01-30-18-55-41.png)
+### Ice Tower
+A mysterious tower in the Tundra... watch out, for strays spawn commonly there!
+![](https://i.ibb.co/DDjgWJG/2021-01-17-18-02-49.png)
+### Killer Bunny Castle
+The Killer Bunny of Caerbannog! Now in your Minecraft World! Go into its chamber and get amazing loot!
+![](https://i.ibb.co/qmjbhqJ/2021-02-13-21-41-35.png)
 
 ## Air Features
 
