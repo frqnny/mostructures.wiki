@@ -11,6 +11,6 @@ This will determine the chances for each "feature." They are in chance: If a fea
 For more advanced structures, these are true/false statements so you can turn them on or off. Structures uses more advanced code in Minecraft, and will appear in /locate.
 
 ## Structure Chances
-These work differently than feature chances. Each structure has a "separation" amount, which is the minimum amount of chunks that they can be away from another structure of its type. "Spacing" corresponds to the maximum amount they can be apart.
+These work differently than feature chances. Each structure has a "separation" amount, which is the minimum amount of chunks that they can be away from another structure of its type. "Spacing" corresponds to the average amount of chunks between structures. 
 
 
